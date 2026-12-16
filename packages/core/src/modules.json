@@ -1,0 +1,193 @@
+{
+  "src": "core.cjs",
+  "out": "core.ts",
+  "lines": 4950,
+  "exports": 114,
+  "modules": [
+    {
+      "module": "errors.ts",
+      "line": 187,
+      "end": 198
+    },
+    {
+      "module": "hash.ts",
+      "line": 199,
+      "end": 205
+    },
+    {
+      "module": "regions.ts",
+      "line": 206,
+      "end": 284
+    },
+    {
+      "module": "merge3.ts",
+      "line": 285,
+      "end": 327
+    },
+    {
+      "module": "decide.ts",
+      "line": 328,
+      "end": 359
+    },
+    {
+      "module": "manifest.ts",
+      "line": 360,
+      "end": 413
+    },
+    {
+      "module": "audit.ts",
+      "line": 414,
+      "end": 468
+    },
+    {
+      "module": "metrics.ts",
+      "line": 469,
+      "end": 685
+    },
+    {
+      "module": "migrate.ts",
+      "line": 686,
+      "end": 781
+    },
+    {
+      "module": "resource-profile.ts",
+      "line": 782,
+      "end": 857
+    },
+    {
+      "module": "packversion.ts",
+      "line": 858,
+      "end": 952
+    },
+    {
+      "module": "support.ts",
+      "line": 953,
+      "end": 1023
+    },
+    {
+      "module": "paths.ts",
+      "line": 1024,
+      "end": 1062
+    },
+    {
+      "module": "txn.ts",
+      "line": 1063,
+      "end": 1258
+    },
+    {
+      "module": "backup.ts",
+      "line": 1259,
+      "end": 1492
+    },
+    {
+      "module": "kept-assets.ts",
+      "line": 1493,
+      "end": 1529
+    },
+    {
+      "module": "store.ts",
+      "line": 1530,
+      "end": 1577
+    },
+    {
+      "module": "generate.ts",
+      "line": 1578,
+      "end": 1974
+    },
+    {
+      "module": "png.ts",
+      "line": 1975,
+      "end": 2058
+    },
+    {
+      "module": "content.ts",
+      "line": 2059,
+      "end": 2468
+    },
+    {
+      "module": "emitter-spi.ts",
+      "line": 2469,
+      "end": 2657
+    },
+    {
+      "module": "template-store.ts",
+      "line": 2658,
+      "end": 3019
+    },
+    {
+      "module": "template-emitter.ts",
+      "line": 3020,
+      "end": 3114
+    },
+    {
+      "module": "templates/index.ts",
+      "line": 3115,
+      "end": 3160
+    },
+    {
+      "module": "templates/fabric26.ts",
+      "line": 3161,
+      "end": 3515
+    },
+    {
+      "module": "scaffold.ts",
+      "line": 3516,
+      "end": 3569
+    },
+    {
+      "module": "jdk.ts",
+      "line": 3570,
+      "end": 3681
+    },
+    {
+      "module": "jdk-dist.ts",
+      "line": 3682,
+      "end": 3683
+    },
+    {
+      "module": "unzip.ts",
+      "line": 3684,
+      "end": 3760
+    },
+    {
+      "module": "jdk-dist.ts",
+      "line": 3761,
+      "end": 3869
+    },
+    {
+      "module": "build.ts",
+      "line": 3870,
+      "end": 3871
+    },
+    {
+      "module": "gradle.ts",
+      "line": 3872,
+      "end": 3944
+    },
+    {
+      "module": "build.ts",
+      "line": 3945,
+      "end": 4070
+    },
+    {
+      "module": "artifact.ts",
+      "line": 4071,
+      "end": 4207
+    },
+    {
+      "module": "lint.ts",
+      "line": 4208,
+      "end": 4433
+    },
+    {
+      "module": "spec.ts",
+      "line": 4434,
+      "end": 4609
+    },
+    {
+      "module": "gradle-dist.ts",
+      "line": 4610,
+      "end": 4949
+    }
+  ]
+}

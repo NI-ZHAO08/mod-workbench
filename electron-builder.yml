@@ -1,0 +1,53 @@
+# electron-builder 打包配置
+# 产物：NSIS 安装包（76~80MB）+ 便携版 exe。
+# 关键约束：
+#  ① files 只收构建产物与 package.json —— 源码、重建脚本、参考件都不进包；
+#  ② 构建产物根是 apps/desktop/dist（不是仓库根 dist）：这是原始 asar 的包内布局，
+#     package.json 的 main 也指向 apps/desktop/dist/main.cjs，两者必须一致，
+#     否则 asar 里一个文件都没有、应用白屏启动即退；
+#  ③ 打包后 core 是 apps/desktop/dist/core.cjs（CJS），main 也是 CJS，不依赖 node_modules；
+#  ④ asar 开着，--selftest / --screenshot 走 require('./core.cjs')，asar 内可读。
+appId: com.modwork.workbench
+productName: 模组工作台
+copyright: 模组工作台
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - apps/desktop/dist/**/*
+  - package.json
+
+# main 已在 package.json 里写成 apps/desktop/dist/main.cjs，extraMetadata 会整条覆盖它，
+# 所以这里显式重复一次同样的值，避免两条路径再次分叉。
+extraMetadata:
+  main: apps/desktop/dist/main.cjs
+
+asar: true
+compression: maximum
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  # 没有图标文件时不写 icon 字段，electron-builder 会用默认 Electron 图标；
+  # 有 build/icon.ico（≥256×256）时自动优先使用。
+  artifactName: ${productName}-${version}-${arch}.${ext}
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 模组工作台
+  deleteAppDataOnUninstall: false
+  # 记忆：electron-builder 的 InstallLocation 是空串，重装走向导会崩在 System.dll；
+  # 用 /S 静默安装可绕过（见 CHANGELOG「已知问题」）。
+  include: build/installer.nsh
+
+portable:
+  artifactName: ${productName}-${version}-portable.${ext}

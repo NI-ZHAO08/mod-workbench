@@ -1,0 +1,20 @@
+{
+  "lines": 1178,
+  "modules": [
+    {
+      "module": "apps/web/js/data.js",
+      "line": 2,
+      "end": 212
+    },
+    {
+      "module": "apps/web/js/texture.js",
+      "line": 213,
+      "end": 276
+    },
+    {
+      "module": "apps/web/js/app.js",
+      "line": 277,
+      "end": 1178
+    }
+  ]
+}

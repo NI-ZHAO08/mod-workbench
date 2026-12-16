@@ -1,0 +1,29 @@
+{
+  "name": "mod-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minecraft Java 版 Mod 工作台：声明式生成 + 文件生命周期管理 + 一键构建",
+  "author": "模组工作台",
+  "license": "MIT",
+  "main": "apps/desktop/dist/main.cjs",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node apps/desktop/build.mjs",
+    "start": "npm run build && electron .",
+    "test": "node --experimental-strip-types --test packages/core/test/*.test.ts apps/desktop/test/*.test.cjs",
+    "test:jade": "node scripts/test-jade.mjs",
+    "test:smoke": "node packages/core/test/smoke.mjs && node packages/core/test/smoke-dist.mjs",
+    "dist": "npm run build && electron-builder",
+    "dist:portable": "npm run build && node scripts/package-portable.mjs",
+    "setup:electron": "install-electron",
+    "package:windows": "node scripts/package-windows-folder.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "^26.0.12",
+    "esbuild": "^0.28.2"
+  }
+}
